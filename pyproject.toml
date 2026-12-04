@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iguia-ai"
+version = "0.1.0"
+description = "Serviço de inteligência artificial do IGuia"
+requires-python = ">=3.12"
+dependencies = ["PyMuPDF>=1.26,<2", "python-dotenv==1.2.4"]
+
+[project.optional-dependencies]
+gemini = ["google-genai==2.29.0"]
+groq = ["groq==1.7.0"]
+postgres = ["psycopg[binary]==3.3.6"]
+reranking = ["FlagEmbedding==1.4.2"]
+recuperacao = [
+    "numpy==2.5.3",
+    "sentence-transformers==6.1.0",
+    "torch==2.14.1",
+    "transformers==5.19.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,10 @@
+{
+  "arquivo_chunks": "dados/processados/chunks.jsonl",
+  "diretorio_indice": "dados/experimentos/indice",
+  "diretorio_modelos": "dados/modelos",
+  "modelo_embeddings": "BAAI/bge-m3",
+  "revisao_modelo": "5617a9f61b028005a4858fdac845db406aefb181",
+  "dispositivo": "cpu",
+  "tamanho_lote": 2,
+  "top_k": 5
+}

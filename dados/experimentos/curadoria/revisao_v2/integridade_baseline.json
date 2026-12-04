@@ -1,0 +1,197 @@
+{
+  "data_conferencia": "2026-10-24",
+  "natureza": "Conferencia de preservacao dos insumos anteriores; nao e avaliacao de qualidade.",
+  "arquivos_originais_conferidos": 106,
+  "arquivos_intactos": 98,
+  "arquivos_alterados_autorizados": [
+    "src/iguia_ai/experimentos/avaliar_recuperacao.py",
+    "src/iguia_ai/experimentos/estado_experimento.py",
+    "src/iguia_ai/experimentos/executar_recuperacao.py",
+    "src/iguia_ai/experimentos/fluxo_recuperacao.py",
+    "src/iguia_ai/experimentos/migrar_pgvector.py",
+    "src/iguia_ai/experimentos/preparar_indice.py",
+    "docs/artigo.md",
+    "docs/CONTEXTO_PROJETO.md"
+  ],
+  "dados_anteriores": [
+    {
+      "caminho": "dados/brutos/Manual_de_IG_2026_02_03.pdf",
+      "sha256_antes": "9c110ce6bd3f29a5a1851564458dd6dc44ee841ee08ba9267db09fcbac4859a6",
+      "sha256_depois": "9c110ce6bd3f29a5a1851564458dd6dc44ee841ee08ba9267db09fcbac4859a6"
+    },
+    {
+      "caminho": "dados/brutos/portaria_IG_04.2022.pdf",
+      "sha256_antes": "133415c580ab9630cc4db027ec43702683531879ff19908b3d951c751f1374e3",
+      "sha256_depois": "133415c580ab9630cc4db027ec43702683531879ff19908b3d951c751f1374e3"
+    },
+    {
+      "caminho": "dados/processados/chunks.jsonl",
+      "sha256_antes": "009871497dad4b1bcca4090722c1c5198a3a12ad0207b2eceff8357c92e0bdd1",
+      "sha256_depois": "009871497dad4b1bcca4090722c1c5198a3a12ad0207b2eceff8357c92e0bdd1"
+    },
+    {
+      "caminho": "dados/processados/relatorio_corpus.json",
+      "sha256_antes": "abc0ebb2fc3514096778c2ec85921cb56cc800ca463834487e946195a36f63a0",
+      "sha256_depois": "abc0ebb2fc3514096778c2ec85921cb56cc800ca463834487e946195a36f63a0"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/casos.jsonl",
+      "sha256_antes": "d9027a8d804a3294bde19457fd51bac5a3386cb4888f5b5eb392c6b46274659f",
+      "sha256_depois": "d9027a8d804a3294bde19457fd51bac5a3386cb4888f5b5eb392c6b46274659f"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/casos_36_selecionados.jsonl",
+      "sha256_antes": "264bcbfc355eb7d80d6836aed30de3cb2c9dc6bb24a94f464cb087f1cdf985ed",
+      "sha256_depois": "264bcbfc355eb7d80d6836aed30de3cb2c9dc6bb24a94f464cb087f1cdf985ed"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/referencias.jsonl",
+      "sha256_antes": "01e566e4fc433733fdabba5296e38220738168b93f90f36fbdbaa28a76b4215d",
+      "sha256_depois": "01e566e4fc433733fdabba5296e38220738168b93f90f36fbdbaa28a76b4215d"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/referencias_36_selecionados.jsonl",
+      "sha256_antes": "51a9a8cd1b86deac361adf84726f9654b8629fd4ec4c54ae3d63d1ff01fc301a",
+      "sha256_depois": "51a9a8cd1b86deac361adf84726f9654b8629fd4ec4c54ae3d63d1ff01fc301a"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/resultados_A1_36.jsonl",
+      "sha256_antes": "d391fc09d1c2cc8111c35dadd8ee2d4b986c554e6d6fd6ac758f7f24e951ac8b",
+      "sha256_depois": "d391fc09d1c2cc8111c35dadd8ee2d4b986c554e6d6fd6ac758f7f24e951ac8b"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/resultados_A2_36.jsonl",
+      "sha256_antes": "4937b2391c4eef3ebbecc9f7fa68b8dda117858e43bce94444d7a68e7fd552ed",
+      "sha256_depois": "4937b2391c4eef3ebbecc9f7fa68b8dda117858e43bce94444d7a68e7fd552ed"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/resultados_A2_36_consolidado_01.jsonl",
+      "sha256_antes": "bfcefce3caf3285597c5d6945181494c29e04d92c49ee45d4bbd10fb40489b55",
+      "sha256_depois": "bfcefce3caf3285597c5d6945181494c29e04d92c49ee45d4bbd10fb40489b55"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/resultados_A2_36_retomada_01.jsonl",
+      "sha256_antes": "0bc0f13c4e5f7b9a50080cecd274459849a52421d2598bc93d929a9c165d9e2c",
+      "sha256_depois": "0bc0f13c4e5f7b9a50080cecd274459849a52421d2598bc93d929a9c165d9e2c"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/resultados_A2_36_retomada_02.jsonl",
+      "sha256_antes": "6ddfdd8258ceac5c488c4444bcf0365195d3c770c40f03b49d221e89909bf251",
+      "sha256_depois": "6ddfdd8258ceac5c488c4444bcf0365195d3c770c40f03b49d221e89909bf251"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/resultados_recuperacao_pgvector_01.jsonl",
+      "sha256_antes": "f655f442fb6cbc4ad15d9ff719a3f30eb9850c8295d9fc88ad34e61593d0c67b",
+      "sha256_depois": "f655f442fb6cbc4ad15d9ff719a3f30eb9850c8295d9fc88ad34e61593d0c67b"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/comparacao_36_retomada_01/comparacao_A1_A2_36.csv",
+      "sha256_antes": "cc0f8f5a50609bdb3c7cbba48ee8e57dd8b681f1984d5f77ce7d837cbb051715",
+      "sha256_depois": "cc0f8f5a50609bdb3c7cbba48ee8e57dd8b681f1984d5f77ce7d837cbb051715"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/comparacao_36_retomada_01/relatorio_experimento_36.md",
+      "sha256_antes": "238c0f02a9f5885845f2138e2b679ed97d6898a08a5b1b942ce93531696503ba",
+      "sha256_depois": "238c0f02a9f5885845f2138e2b679ed97d6898a08a5b1b942ce93531696503ba"
+    },
+    {
+      "caminho": "dados/experimentos/avaliacao/comparacao_36_retomada_01/resumo_experimento_36.json",
+      "sha256_antes": "b5678a4603ecddfb5de60e289b5e2f8afc092c83a30a27c2c50dfd2cb533c8f6",
+      "sha256_depois": "b5678a4603ecddfb5de60e289b5e2f8afc092c83a30a27c2c50dfd2cb533c8f6"
+    },
+    {
+      "caminho": "dados/experimentos/saidas/a1_primeira_execucao_20261014.json",
+      "sha256_antes": "fcfc9d7f3f743b4af0c80ac9f283f07465d12b8c4e33f41b008d328bf8b92a81",
+      "sha256_depois": "fcfc9d7f3f743b4af0c80ac9f283f07465d12b8c4e33f41b008d328bf8b92a81"
+    },
+    {
+      "caminho": "dados/experimentos/saidas/a2_hyde_20261015T134056929770Z_ff37a345.json",
+      "sha256_antes": "0ddd26363cd4ada0f25e803db7499ee3002e09365d2b54577ca6c6c2183776d5",
+      "sha256_depois": "0ddd26363cd4ada0f25e803db7499ee3002e09365d2b54577ca6c6c2183776d5"
+    },
+    {
+      "caminho": "dados/experimentos/saidas/recuperacao_20261014T185722738530Z_ad9d10c4.json",
+      "sha256_antes": "cde8ff303a27e76dfb02056cff96fede8f1813669540d35b0a93b0b38f84a9bc",
+      "sha256_depois": "cde8ff303a27e76dfb02056cff96fede8f1813669540d35b0a93b0b38f84a9bc"
+    },
+    {
+      "caminho": "dados/experimentos/saidas/recuperacao_20261014T191611226654Z_85d9710c.json",
+      "sha256_antes": "e71d739740088a39aa5e41b026966db6daf48684435b35fd22270955b8203201",
+      "sha256_depois": "e71d739740088a39aa5e41b026966db6daf48684435b35fd22270955b8203201"
+    },
+    {
+      "caminho": "dados/experimentos/indice/embeddings.npy",
+      "sha256_antes": "cc681295582a6633b543ca0fc3fc71c11d81d8ed06c8b6432e8ff078fcc3aac1",
+      "sha256_depois": "cc681295582a6633b543ca0fc3fc71c11d81d8ed06c8b6432e8ff078fcc3aac1"
+    },
+    {
+      "caminho": "dados/experimentos/indice/metadados.json",
+      "sha256_antes": "a72a8c09c29fba3a72a7f004095112d3a13d16b62c6a14757eefe48bb9baae2e",
+      "sha256_depois": "a72a8c09c29fba3a72a7f004095112d3a13d16b62c6a14757eefe48bb9baae2e"
+    },
+    {
+      "caminho": "dados/experimentos/curadoria/auditoria_curadoria_272_chunks.csv",
+      "sha256_antes": "8cf73d6683d305a1fc376edbf39e1b02d97c78b38cd2755cd5e1d91b359603d2",
+      "sha256_depois": "8cf73d6683d305a1fc376edbf39e1b02d97c78b38cd2755cd5e1d91b359603d2"
+    },
+    {
+      "caminho": "dados/experimentos/curadoria/manifesto_curadoria_chunks_iguia.jsonl",
+      "sha256_antes": "f02bdf1f645f224306cc1324b11987c1ffdad77b18b8d4fdc74175ad41774d05",
+      "sha256_depois": "f02bdf1f645f224306cc1324b11987c1ffdad77b18b8d4fdc74175ad41774d05"
+    },
+    {
+      "caminho": "dados/experimentos/curadoria/relatorio_curadoria_chunks_iguia.md",
+      "sha256_antes": "bc979abfc012ca0edfb2ae76310f683efeb140c74e2fca5a1c0a92d60f041a7c",
+      "sha256_depois": "bc979abfc012ca0edfb2ae76310f683efeb140c74e2fca5a1c0a92d60f041a7c"
+    },
+    {
+      "caminho": "dados/experimentos/configuracao_recuperacao.json",
+      "sha256_antes": "d139bf21ab49f7d09bf457e705078c4727d85ebee2a73d3972ca32c6ffeca2e2",
+      "sha256_depois": "d139bf21ab49f7d09bf457e705078c4727d85ebee2a73d3972ca32c6ffeca2e2"
+    }
+  ],
+  "componentes_centrais": [
+    {
+      "caminho": "src/iguia_ai/catalogo_requisitos.py",
+      "sha256_antes": "5d1122ee5fca5ad23ede261d3aad83b6010dc86d94f2fc2390258f91d721918d",
+      "sha256_depois": "5d1122ee5fca5ad23ede261d3aad83b6010dc86d94f2fc2390258f91d721918d"
+    },
+    {
+      "caminho": "src/iguia_ai/solicitacoes.py",
+      "sha256_antes": "42aa4249f32fa59c001bf86c0cc2e45b6bdbb1641d7def5841a17c144813276b",
+      "sha256_depois": "42aa4249f32fa59c001bf86c0cc2e45b6bdbb1641d7def5841a17c144813276b"
+    },
+    {
+      "caminho": "src/iguia_ai/recuperacao/consulta.py",
+      "sha256_antes": "096070d49c35452466907d7ff8649c9097aa6281dd2b34e2dde8f717ac9bb093",
+      "sha256_depois": "096070d49c35452466907d7ff8649c9097aa6281dd2b34e2dde8f717ac9bb093"
+    },
+    {
+      "caminho": "src/iguia_ai/embeddings/bge.py",
+      "sha256_antes": "b226ed402704dd34fc848da5fef353c17d268147ec801839af1dcb77217e2258",
+      "sha256_depois": "b226ed402704dd34fc848da5fef353c17d268147ec801839af1dcb77217e2258"
+    },
+    {
+      "caminho": "src/iguia_ai/recuperacao/recuperador.py",
+      "sha256_antes": "1fc821af3502d8003a3aaaee1bb6020733b96715e250b302da7a99a328df0f90",
+      "sha256_depois": "1fc821af3502d8003a3aaaee1bb6020733b96715e250b302da7a99a328df0f90"
+    },
+    {
+      "caminho": "src/iguia_ai/recuperacao/indice.py",
+      "sha256_antes": "080de954b777b5795f1be82dd3a2e04ff354c914f8016c6c09d30fc1c1521185",
+      "sha256_depois": "080de954b777b5795f1be82dd3a2e04ff354c914f8016c6c09d30fc1c1521185"
+    },
+    {
+      "caminho": "src/iguia_ai/recuperacao/pgvector.py",
+      "sha256_antes": "aa89f9f7831f78300fe9e0186f5b002dbae756ae5f8e5b7b3c7a31aa3bed3dae",
+      "sha256_depois": "aa89f9f7831f78300fe9e0186f5b002dbae756ae5f8e5b7b3c7a31aa3bed3dae"
+    },
+    {
+      "caminho": "src/iguia_ai/recuperacao/armazenamento.py",
+      "sha256_antes": "ba0662471786b42258653e4c2bc1afdfc08b27ad21be7deb0d8e247c3854cf06",
+      "sha256_depois": "ba0662471786b42258653e4c2bc1afdfc08b27ad21be7deb0d8e247c3854cf06"
+    }
+  ],
+  "segredos_incluidos": false,
+  "observacao": "Hashes finais foram comparados aos capturados antes das alteracoes; dados e componentes centrais permaneceram identicos."
+}

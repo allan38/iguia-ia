@@ -1,0 +1,131 @@
+{
+  "natureza": "Importação e validação técnica do armazenamento; não é avaliação de qualidade do RAG.",
+  "executado_em_utc": "2026-10-24T14:46:34.660709+00:00",
+  "status": "importado_e_validado",
+  "armazenamento_vetorial": "pgvector",
+  "identificador_indice_pgvector": "beb11c55db9a7b690714462ec8c50efce1e2e91f62ef7f0c58d812bd0c50fd19",
+  "quantidade_chunks": 66,
+  "dimensao": 1024,
+  "modelo_embeddings": "BAAI/bge-m3",
+  "revisao_modelo": "5617a9f61b028005a4858fdac845db406aefb181",
+  "hash_corpus_sha256": "6c4578d0b174a2f60d1fa5178a8ce71752b095e2e8b4dc1599cc56f9b33ef9ac",
+  "hash_matriz_sha256": "2271ef750dcdb8055109713bb801a73b9d99845c93ee36cc46b12543b06324e3",
+  "versoes": {
+    "postgresql": "18.6",
+    "pgvector": "0.8.7",
+    "psycopg": "3.3.6"
+  },
+  "embeddings_recalculados": 0,
+  "llm_calls": 0,
+  "reimportacao_validada": true,
+  "comparacoes_recuperacao": [
+    {
+      "id_chunk_consulta": "Manual de Indicações Geográficas::2.1",
+      "ids_numpy": [
+        "Manual de Indicações Geográficas::2.1",
+        "Manual de Indicações Geográficas::2.6.1.parte_01",
+        "Manual de Indicações Geográficas::2.2.parte_01",
+        "Manual de Indicações Geográficas::2.4",
+        "Manual de Indicações Geográficas::2.3.parte_01"
+      ],
+      "ids_pgvector": [
+        "Manual de Indicações Geográficas::2.1",
+        "Manual de Indicações Geográficas::2.6.1.parte_01",
+        "Manual de Indicações Geográficas::2.2.parte_01",
+        "Manual de Indicações Geográficas::2.4",
+        "Manual de Indicações Geográficas::2.3.parte_01"
+      ],
+      "similaridades_numpy": [
+        1.0,
+        0.8449803590774536,
+        0.8223352432250977,
+        0.8133242130279541,
+        0.7997423410415649
+      ],
+      "similaridades_pgvector": [
+        1.0,
+        0.844980308712704,
+        0.8223352432250977,
+        0.8133242726325989,
+        0.7997424006462097
+      ],
+      "ids_e_ordem_iguais": true,
+      "scores_equivalentes": true,
+      "tolerancia_absoluta": 1e-06,
+      "tolerancia_relativa": 1e-05,
+      "chunks_e_fragmentos_preservados": true
+    },
+    {
+      "id_chunk_consulta": "Manual de Indicações Geográficas::2.2.parte_01",
+      "ids_numpy": [
+        "Manual de Indicações Geográficas::2.2.parte_01",
+        "Manual de Indicações Geográficas::2.1",
+        "Manual de Indicações Geográficas::7.1.1.d",
+        "Manual de Indicações Geográficas::2.6.1.parte_01",
+        "Manual de Indicações Geográficas::2.2.parte_02"
+      ],
+      "ids_pgvector": [
+        "Manual de Indicações Geográficas::2.2.parte_01",
+        "Manual de Indicações Geográficas::2.1",
+        "Manual de Indicações Geográficas::7.1.1.d",
+        "Manual de Indicações Geográficas::2.6.1.parte_01",
+        "Manual de Indicações Geográficas::2.2.parte_02"
+      ],
+      "similaridades_numpy": [
+        1.0,
+        0.8223352432250977,
+        0.8001629114151001,
+        0.8000674247741699,
+        0.792062520980835
+      ],
+      "similaridades_pgvector": [
+        1.0,
+        0.8223352432250977,
+        0.800162816028265,
+        0.8000673174817983,
+        0.7920625917967523
+      ],
+      "ids_e_ordem_iguais": true,
+      "scores_equivalentes": true,
+      "tolerancia_absoluta": 1e-06,
+      "tolerancia_relativa": 1e-05,
+      "chunks_e_fragmentos_preservados": true
+    },
+    {
+      "id_chunk_consulta": "Manual de Indicações Geográficas::2.2.parte_02",
+      "ids_numpy": [
+        "Manual de Indicações Geográficas::2.2.parte_02",
+        "Manual de Indicações Geográficas::2.2.parte_01",
+        "Manual de Indicações Geográficas::2.6.2.parte_01",
+        "Manual de Indicações Geográficas::3.2.1.parte_01",
+        "Manual de Indicações Geográficas::7.1.1.d"
+      ],
+      "ids_pgvector": [
+        "Manual de Indicações Geográficas::2.2.parte_02",
+        "Manual de Indicações Geográficas::2.2.parte_01",
+        "Manual de Indicações Geográficas::2.6.2.parte_01",
+        "Manual de Indicações Geográficas::3.2.1.parte_01",
+        "Manual de Indicações Geográficas::7.1.1.d"
+      ],
+      "similaridades_numpy": [
+        0.9999998211860657,
+        0.792062520980835,
+        0.7705122232437134,
+        0.7615512609481812,
+        0.7317713499069214
+      ],
+      "similaridades_pgvector": [
+        1.0,
+        0.7920625917967523,
+        0.7705121269974832,
+        0.7615512836441864,
+        0.7317713280984522
+      ],
+      "ids_e_ordem_iguais": true,
+      "scores_equivalentes": true,
+      "tolerancia_absoluta": 1e-06,
+      "tolerancia_relativa": 1e-05,
+      "chunks_e_fragmentos_preservados": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "natureza": "Validacao tecnica de versoes isoladas; nenhuma avaliacao RAG curada foi executada.",
+  "verificado_em_utc": "2026-10-24T14:49:13.262301+00:00",
+  "versoes": [
+    {
+      "versao_corpus": "corpus_original_v1",
+      "quantidade_chunks": 272,
+      "identificador_indice_pgvector": "e93830222753d2c88e730eff0fb67a25250db197646b044f840dde6d3f33bd45",
+      "hash_corpus_sha256": "009871497dad4b1bcca4090722c1c5198a3a12ad0207b2eceff8357c92e0bdd1",
+      "hash_matriz_sha256": "cc681295582a6633b543ca0fc3fc71c11d81d8ed06c8b6432e8ff078fcc3aac1",
+      "hash_metadados_sha256": "a72a8c09c29fba3a72a7f004095112d3a13d16b62c6a14757eefe48bb9baae2e",
+      "configuracao": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\configuracao_recuperacao.json",
+      "mesma_tabela_com_selecao_por_identificador": true
+    },
+    {
+      "versao_corpus": "corpus_curado_estrito_v2",
+      "quantidade_chunks": 66,
+      "identificador_indice_pgvector": "beb11c55db9a7b690714462ec8c50efce1e2e91f62ef7f0c58d812bd0c50fd19",
+      "hash_corpus_sha256": "6c4578d0b174a2f60d1fa5178a8ce71752b095e2e8b4dc1599cc56f9b33ef9ac",
+      "hash_matriz_sha256": "2271ef750dcdb8055109713bb801a73b9d99845c93ee36cc46b12543b06324e3",
+      "hash_metadados_sha256": "f739d7247e863a1ee57eb802593e646ea2f39a51ca54cf474a501ff54d35eb37",
+      "configuracao": "dados\\experimentos\\curadoria\\indices\\estrito_v2\\configuracao_recuperacao.json",
+      "mesma_tabela_com_selecao_por_identificador": true
+    },
+    {
+      "versao_corpus": "corpus_curado_ampliado_v2",
+      "quantidade_chunks": 126,
+      "identificador_indice_pgvector": "d97200ccb23b3fd17645fb3bcd72ccedb6d3ef41ba7754c727de7efd6d79a6d9",
+      "hash_corpus_sha256": "d0212dde0e8e252f72e190171524f31b59d89a8cba4ce8d6aaa01eb7bca99829",
+      "hash_matriz_sha256": "f60bf67dd5e69be4724b65cc7aab43c0b3bcc1f6fde659b3f690aa7f22c7267a",
+      "hash_metadados_sha256": "2dd1fa4016238bbb729e8d0c8860e305ee64b68d0fb1db2c05292e32a220263a",
+      "configuracao": "dados\\experimentos\\curadoria\\indices\\ampliado_v2\\configuracao_recuperacao.json",
+      "mesma_tabela_com_selecao_por_identificador": true
+    }
+  ],
+  "embeddings_recalculados": 0,
+  "llm_calls": 0,
+  "baseline_pre_e_pos_preservado": true,
+  "filtros_por_requisito_ativados": false
+}

@@ -1,0 +1,44 @@
+# Credenciais locais; o exemplo sem segredos faz parte do projeto.
+.env
+.env.*
+!.env.example
+
+# Ambientes, bytecode e metadados gerados pela instalacao Python.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Pesos e caches sao preparados a partir das revisoes registradas no codigo.
+/dados/modelos/
+.cache/
+
+# Configuracao pessoal da IDE e arquivos do sistema operacional.
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Saidas de ferramentas de qualidade, sem excluir os testes automatizados.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Reconstrucoes locais; o corpus congelado em dados/processados e mantido.
+/dados/reconstruidos/
+
+# Paineis regeneraveis a partir dos JSONL publicados.
+# O explorador dados/experimentos/inspecao_chunks_corpus.html permanece incluido.
+/dados/experimentos/avaliacao/**/*.inspecao.html
+/dados/experimentos/avaliacao/inspecao_A1_A2_36.html
+
+# Nao ignorar dados/, testes/, JSONL, PDFs ou matrizes NPY genericamente:
+# esses arquivos integram o pacote de replicacao e sua proveniencia.

@@ -1,0 +1,1 @@
+-e .[recuperacao,postgres,gemini,groq,reranking]

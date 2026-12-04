@@ -1,0 +1,1478 @@
+{
+  "criado_em": "2026-10-24T14:44:51.762814+00:00",
+  "arquivo_chunks": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\curadoria\\indices\\estrito_v2\\chunks.jsonl",
+  "hash_corpus_sha256": "6c4578d0b174a2f60d1fa5178a8ce71752b095e2e8b4dc1599cc56f9b33ef9ac",
+  "modelo_embeddings": "BAAI/bge-m3",
+  "revisao_modelo": "5617a9f61b028005a4858fdac845db406aefb181",
+  "limite_tokens": 8192,
+  "tokens_por_chunk": {
+    "Manual de Indicações Geográficas::2.1": 299,
+    "Manual de Indicações Geográficas::2.2.parte_01": 344,
+    "Manual de Indicações Geográficas::2.2.parte_02": 424,
+    "Manual de Indicações Geográficas::2.3.parte_01": 305,
+    "Manual de Indicações Geográficas::2.3.parte_02": 1191,
+    "Manual de Indicações Geográficas::2.4": 158,
+    "Manual de Indicações Geográficas::2.6.1.parte_01": 549,
+    "Manual de Indicações Geográficas::2.6.1.parte_02": 586,
+    "Manual de Indicações Geográficas::2.6.2.parte_01": 524,
+    "Manual de Indicações Geográficas::2.6.2.parte_02": 315,
+    "Manual de Indicações Geográficas::3.1.parte_01": 368,
+    "Manual de Indicações Geográficas::3.1.parte_02": 761,
+    "Manual de Indicações Geográficas::3.1.parte_03": 54,
+    "Manual de Indicações Geográficas::3.1.parte_04": 689,
+    "Manual de Indicações Geográficas::3.2.parte_01": 429,
+    "Manual de Indicações Geográficas::3.2.parte_02": 200,
+    "Manual de Indicações Geográficas::3.2.1.parte_01": 525,
+    "Manual de Indicações Geográficas::3.2.1.parte_02": 340,
+    "Manual de Indicações Geográficas::3.2.2.parte_01": 503,
+    "Manual de Indicações Geográficas::3.2.2.parte_02": 542,
+    "Manual de Indicações Geográficas::5": 276,
+    "Manual de Indicações Geográficas::5.1": 402,
+    "Manual de Indicações Geográficas::5.2.parte_01": 194,
+    "Manual de Indicações Geográficas::5.2.parte_02": 432,
+    "Manual de Indicações Geográficas::5.3": 272,
+    "Manual de Indicações Geográficas::5.4.parte_01": 587,
+    "Manual de Indicações Geográficas::5.4.parte_02": 242,
+    "Manual de Indicações Geográficas::6.2.parte_01": 108,
+    "Manual de Indicações Geográficas::6.2.parte_02": 961,
+    "Manual de Indicações Geográficas::7.1.1.intro.contexto": 383,
+    "Manual de Indicações Geográficas::7.1.1.intro.requisitos": 228,
+    "Manual de Indicações Geográficas::7.1.1.intro.orientacoes": 365,
+    "Manual de Indicações Geográficas::7.1.1.a": 150,
+    "Manual de Indicações Geográficas::7.1.1.b": 116,
+    "Manual de Indicações Geográficas::7.1.1.c": 129,
+    "Manual de Indicações Geográficas::7.1.1.d": 348,
+    "Manual de Indicações Geográficas::7.1.1.e": 522,
+    "Manual de Indicações Geográficas::7.1.1.f.finalidade_condicoes": 238,
+    "Manual de Indicações Geográficas::7.1.1.f.tipos": 292,
+    "Manual de Indicações Geográficas::7.1.1.f.configuracao_custos": 486,
+    "Manual de Indicações Geográficas::7.1.1.f.estrutura_controle": 405,
+    "Manual de Indicações Geográficas::7.1.1.g": 263,
+    "Manual de Indicações Geográficas::7.1.1.h": 224,
+    "Manual de Indicações Geográficas::7.1.6.parte_01": 475,
+    "Portaria INPI/PR nº 04/2022::Art.9º.§1": 93,
+    "Portaria INPI/PR nº 04/2022::Art.9º.§2": 97,
+    "Portaria INPI/PR nº 04/2022::Art.9º.§3": 97,
+    "Portaria INPI/PR nº 04/2022::Art.9º.§4": 94,
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.I": 107,
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.II": 107,
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.III": 98,
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.IV": 92,
+    "Portaria INPI/PR nº 04/2022::Art.12": 63,
+    "Portaria INPI/PR nº 04/2022::Art.13.I": 64,
+    "Portaria INPI/PR nº 04/2022::Art.13.II": 76,
+    "Portaria INPI/PR nº 04/2022::Art.13.III": 62,
+    "Portaria INPI/PR nº 04/2022::Art.13.IV": 86,
+    "Portaria INPI/PR nº 04/2022::Art.15.§unico": 94,
+    "Portaria INPI/PR nº 04/2022::Art.16.II.a": 67,
+    "Portaria INPI/PR nº 04/2022::Art.16.II.b": 62,
+    "Portaria INPI/PR nº 04/2022::Art.16.II.c": 67,
+    "Portaria INPI/PR nº 04/2022::Art.16.II.d": 91,
+    "Portaria INPI/PR nº 04/2022::Art.16.II.e": 100,
+    "Portaria INPI/PR nº 04/2022::Art.16.II.f": 89,
+    "Portaria INPI/PR nº 04/2022::Art.16.II.g": 63,
+    "Portaria INPI/PR nº 04/2022::Art.16.II.h": 69
+  },
+  "total_tokens_corpus": 19042,
+  "maior_chunk_tokens": 1191,
+  "dispositivo": "cpu",
+  "tamanho_lote": 2,
+  "top_k_piloto": 5,
+  "versao_python": "3.14.8",
+  "versoes_bibliotecas": {
+    "numpy": "2.5.3",
+    "sentence-transformers": "6.1.0",
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "1.33.0"
+  },
+  "versao_indice": 1,
+  "campo_texto": "texto_recuperacao",
+  "similaridade": "cosseno",
+  "normalizados": true,
+  "dimensao": 1024,
+  "quantidade_chunks": 66,
+  "ids_chunks": [
+    "Manual de Indicações Geográficas::2.1",
+    "Manual de Indicações Geográficas::2.2.parte_01",
+    "Manual de Indicações Geográficas::2.2.parte_02",
+    "Manual de Indicações Geográficas::2.3.parte_01",
+    "Manual de Indicações Geográficas::2.3.parte_02",
+    "Manual de Indicações Geográficas::2.4",
+    "Manual de Indicações Geográficas::2.6.1.parte_01",
+    "Manual de Indicações Geográficas::2.6.1.parte_02",
+    "Manual de Indicações Geográficas::2.6.2.parte_01",
+    "Manual de Indicações Geográficas::2.6.2.parte_02",
+    "Manual de Indicações Geográficas::3.1.parte_01",
+    "Manual de Indicações Geográficas::3.1.parte_02",
+    "Manual de Indicações Geográficas::3.1.parte_03",
+    "Manual de Indicações Geográficas::3.1.parte_04",
+    "Manual de Indicações Geográficas::3.2.parte_01",
+    "Manual de Indicações Geográficas::3.2.parte_02",
+    "Manual de Indicações Geográficas::3.2.1.parte_01",
+    "Manual de Indicações Geográficas::3.2.1.parte_02",
+    "Manual de Indicações Geográficas::3.2.2.parte_01",
+    "Manual de Indicações Geográficas::3.2.2.parte_02",
+    "Manual de Indicações Geográficas::5",
+    "Manual de Indicações Geográficas::5.1",
+    "Manual de Indicações Geográficas::5.2.parte_01",
+    "Manual de Indicações Geográficas::5.2.parte_02",
+    "Manual de Indicações Geográficas::5.3",
+    "Manual de Indicações Geográficas::5.4.parte_01",
+    "Manual de Indicações Geográficas::5.4.parte_02",
+    "Manual de Indicações Geográficas::6.2.parte_01",
+    "Manual de Indicações Geográficas::6.2.parte_02",
+    "Manual de Indicações Geográficas::7.1.1.intro.contexto",
+    "Manual de Indicações Geográficas::7.1.1.intro.requisitos",
+    "Manual de Indicações Geográficas::7.1.1.intro.orientacoes",
+    "Manual de Indicações Geográficas::7.1.1.a",
+    "Manual de Indicações Geográficas::7.1.1.b",
+    "Manual de Indicações Geográficas::7.1.1.c",
+    "Manual de Indicações Geográficas::7.1.1.d",
+    "Manual de Indicações Geográficas::7.1.1.e",
+    "Manual de Indicações Geográficas::7.1.1.f.finalidade_condicoes",
+    "Manual de Indicações Geográficas::7.1.1.f.tipos",
+    "Manual de Indicações Geográficas::7.1.1.f.configuracao_custos",
+    "Manual de Indicações Geográficas::7.1.1.f.estrutura_controle",
+    "Manual de Indicações Geográficas::7.1.1.g",
+    "Manual de Indicações Geográficas::7.1.1.h",
+    "Manual de Indicações Geográficas::7.1.6.parte_01",
+    "Portaria INPI/PR nº 04/2022::Art.9º.§1",
+    "Portaria INPI/PR nº 04/2022::Art.9º.§2",
+    "Portaria INPI/PR nº 04/2022::Art.9º.§3",
+    "Portaria INPI/PR nº 04/2022::Art.9º.§4",
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.I",
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.II",
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.III",
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.IV",
+    "Portaria INPI/PR nº 04/2022::Art.12",
+    "Portaria INPI/PR nº 04/2022::Art.13.I",
+    "Portaria INPI/PR nº 04/2022::Art.13.II",
+    "Portaria INPI/PR nº 04/2022::Art.13.III",
+    "Portaria INPI/PR nº 04/2022::Art.13.IV",
+    "Portaria INPI/PR nº 04/2022::Art.15.§unico",
+    "Portaria INPI/PR nº 04/2022::Art.16.II.a",
+    "Portaria INPI/PR nº 04/2022::Art.16.II.b",
+    "Portaria INPI/PR nº 04/2022::Art.16.II.c",
+    "Portaria INPI/PR nº 04/2022::Art.16.II.d",
+    "Portaria INPI/PR nº 04/2022::Art.16.II.e",
+    "Portaria INPI/PR nº 04/2022::Art.16.II.f",
+    "Portaria INPI/PR nº 04/2022::Art.16.II.g",
+    "Portaria INPI/PR nº 04/2022::Art.16.II.h"
+  ],
+  "hash_matriz_sha256": "2271ef750dcdb8055109713bb801a73b9d99845c93ee36cc46b12543b06324e3",
+  "versao_corpus": "corpus_curado_estrito_v2",
+  "hash_manifesto_sha256": "067e852c03355954b0327996e434838ccd839a68fce14223283a499c4e3b8ede",
+  "hash_corpus_origem_sha256": "009871497dad4b1bcca4090722c1c5198a3a12ad0207b2eceff8357c92e0bdd1",
+  "identificador_indice_origem": "e93830222753d2c88e730eff0fb67a25250db197646b044f840dde6d3f33bd45",
+  "indices_linhas_origem": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    59,
+    60,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    86,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    157,
+    158,
+    159,
+    160,
+    161,
+    166,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175
+  ],
+  "metadados_recuperacao": {
+    "Manual de Indicações Geográficas::2.1": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DESCRICAO_PRODUTO",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Diferencia IP e DO pela notoriedade territorial ou influência do meio e reproduz as definições dos arts. 177 e 178 da LPI.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.2.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "PROCESSO_IP"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "IP"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define IP e centros de extração, produção e fabricação; ajuda a interpretar a atividade pela qual o território ficou conhecido.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.2.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "PROCESSO_IP"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "IP"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "A definição e os exemplos são IP, mas o aviso sobre representação antiga de Porto Digital é acessório.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Completa IP com serviços e exemplos de notoriedade; o aviso sobre selo é secundário ao conceito de procedência.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.3.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define DO, fatores naturais, fatores humanos e qualidades mensuráveis, conceitos necessários à descrição do vínculo territorial.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.3.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Predomina DO, mas o fechamento trata da escolha IP/DO e inexistência de hierarquia; o chunk inteiro não é exclusivo de DO.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Define características e exige influência natural e humana com exemplos de DO; também esclarece escolha e inexistência de hierarquia entre IP e DO.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.4": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DELIMITACAO_AREA",
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "DIREITO_USO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Além da natureza declaratória, condiciona o uso ao território, ao caderno e ao controle; oferece orientação material sobre condições de uso.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.6.1.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige produto definido, descrição de composição e particularidades e sistema produtivo convergente; aborda processos IP e influência territorial DO.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.6.1.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Tabela achatada: características do leite, vinho e outros produtos não são exigências universais.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Exemplifica produto, descrição e informações complementares em tabela achatada; todos os produtos devem satisfazer os pressupostos da espécie.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.6.2.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define serviço e exige que o caderno descreva prestação, particularidades, técnica e influência do meio, com exemplos concretos.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::2.6.2.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Exemplos tabulares continuam a parte 01; suas características não devem virar obrigações universais.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Continua os exemplos de serviços e diferencia notoriedade IP de influência territorial DO; apoia a descrição do serviço no caderno.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.1.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define nome geográfico e gentílico como referência a localidade identificável e inicia a tipologia de lugares e feições protegíveis.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.1.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Mistura conceitos, proibições, representação e tabelas; separação exige outra variante de chunking.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Relaciona nome e lugar reconhecido, veda nomes fictícios e explica designações oficiais, tradicionais e costumeiras, siglas e exemplos.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.1.parte_03": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Depende da explicação de siglas na parte 02, também ativa; tamanho curto não basta para inativar.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Contrasta BH - Belo Horizonte, Belo Horizonte e Belo Horizonte - MG como exemplos registráveis ou irregistráveis; aplicação normativa curta, não mero cabeçalho.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.1.parte_04": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Mistura gentílicos, relação nome/produto e exceção histórica Cachaça; não extrapolar a exceção.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Completa exemplos de siglas, define gentílico e delimita proteção do nome diante do produto; ressalva a polissemia de Cachaça.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.2.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Explica complementos como Região de e área protegida maior ou menor que o território político associado ao nome.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.2.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Conclui exemplos de Goiabeiras, Cruzeiro do Sul e Região de Mara Rosa, relacionando nome escolhido e abrangência territorial.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.2.1.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Especifica para IP a escolha do nome e seus complementos segundo a notoriedade comprovada e exemplifica áreas de Astro.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.2.1.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Continua a tabela IP e distingue complemento integrante do nome de produto acompanhante; exige notoriedade do termo protegido.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.2.2.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Diferencia escolha do nome DO da notoriedade IP e relaciona área ambiental, fatores do meio e produto, com exemplos de Melópolis.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::3.2.2.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Completa exemplos DO e distingue nome protegido, complemento e produto associado; a remissão final à alteração é secundária.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::5": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Sistematiza impedimentos do nome por uso comum, variedade, raça e homonímia; ajuda a avaliar identificação do nome no caderno.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::5.1": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Explica nome geográfico tornado denominação de produto e exemplifica Queijo Minas de Varginha; interpretação direta do nome protegível.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::5.2.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Enuncia vedação de nomes de variedades vegetais e inicia a referência à definição de cultivar, delimitando o nome geográfico.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::5.2.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Definição e exemplos de cultivar continuam a parte 01; produto vegetal não determina espécie IP/DO.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Completa o conceito de cultivar e aplica a vedação a Uva Itália, Abacaxi Vitória e Feijão Carioca; explica confusão com o mesmo produto.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::5.3": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Aplica vedação a nomes de raças animais com exemplos e delimita sua relação com o mesmo produto ou serviço.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::5.4.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define homonímia e condições cumulativas de confusão e exemplifica diferenciação substancial do nome e do sinal.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::5.4.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Completa exemplos de homônimos e efeitos da afinidade de produtos e de proteção anterior no Brasil para o nome escolhido.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::6.2.parte_01": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DELIMITACAO_AREA",
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "DIREITO_USO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": "A condição de controle continua em 6.2.parte_02; ambas ativas, IDs e conteúdo preservados.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Introduz requisitos cumulativos de uso: território e cumprimento do caderno; a condição de controle continua na parte 02, também ativa.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::6.2.parte_02": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DELIMITACAO_AREA",
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "DIREITO_USO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Uso e custos convivem com exemplos longos; custo não equivale a taxa lucrativa nem associação obrigatória.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Completa controle, veda taxa lucrativa e exigência de associação e exemplifica usuários habilitados ou não; interpretação direta de uso e controle.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.intro.contexto": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DESCRICAO_PRODUTO",
+        "DELIMITACAO_AREA",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO",
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO",
+        "SANCOES"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Provas históricas e científicas ficam à parte no pedido; a menção não as impõe na seção.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige caderno realista e participativo e separa legislação genérica e comprovação externa do caderno; regra transversal de elaboração.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.intro.requisitos": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DESCRICAO_PRODUTO",
+        "DELIMITACAO_AREA",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO",
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO",
+        "SANCOES"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "A lista geral contém requisito IP e requisito DO; ambas as espécies não eliminam condições de cada item.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Enumera os oito requisitos mínimos do caderno e diferencia processo IP de características e processo de obtenção DO.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.intro.orientacoes": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "DESCRICAO_PRODUTO",
+        "DELIMITACAO_AREA",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO",
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO",
+        "SANCOES"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige clareza, objetividade e realidade, admite ilustrações e anexos e dispensa disposições gerais e técnicas comuns ao segmento.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.a": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Determina nome específico, vínculo com identidade local e vedação a nome inventado sem relação territorial.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.b": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige descrição clara e detalhada do produto ou serviço, particularidades, atributos e eventuais diferenciais.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.c": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige correspondência da área do caderno com o instrumento oficial, permitindo concisão e outros termos sem divergências.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.d": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "PROCESSO_IP"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Determina descrição do processo IP com concisão em etapas genéricas e detalhe nas específicas, ilustrada pelo manejo do leite de Astro.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.e": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Determina qualidades ou características DO, fatores e processo de obtenção; exige na área as etapas de influência determinante.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.f.finalidade_condicoes": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DELIMITACAO_AREA",
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige explicar etapas de avaliação e controlar localização e cumprimento do caderno, com foco no vínculo do produto ao território.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.f.tipos": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define autocontrole, controle interno e externo e permite combinação adequada à realidade, abrangendo associados e não associados.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.f.configuracao_custos": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Orienta agentes, periodicidade, comunicação e custos proporcionais, sem barreiras ao uso nem obrigatoriedade de valores no caderno.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.f.estrutura_controle": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige composição da estrutura de controle, recomenda diversidade e autonomia e esclarece que o INPI não pode integrá-la.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.g": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define condições e proibições de uso com base no art. 15 e permite regras facultativas acordadas pela coletividade.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.1.h": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CONDICOES_USO",
+        "SANCOES"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": "Sanções são eventuais; advertência, multa e suspensão são exemplos, não exigências universais.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Trata de eventuais sanções com exemplos e aprovação coletiva, sem universalizá-las; reafirma finalidade descritiva do caderno.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Manual de Indicações Geográficas::7.1.6.parte_01": {
+      "categoria_curadoria": "APOIO_INDIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DELIMITACAO_AREA",
+        "NOME_GEOGRAFICO",
+        "CARACTERISTICAS_DO",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "DELIMITACAO_OFICIAL",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": "Instrumento oficial externo. Ativação protege gabarito, não vira núcleo; isso favorece cobertura das referências conhecidas.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige instrumento oficial coerente com o caderno e fundamenta área IP; função externa preservada, ativo excepcionalmente por proteção do gabarito.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.9º.§1": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "PROCESSO_IP"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "IP"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define IP pela notoriedade do centro territorial de extração, produção, fabricação ou serviço.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.9º.§2": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define DO pelas qualidades ou características devidas ao meio, com fatores naturais e humanos; interpretação direta do requisito DO.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.9º.§3": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define nome ou gentílico, admite produto acompanhante e exige lugar com identidade reconhecida.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.9º.§4": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO",
+        "PROCESSO_IP"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "IP"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Esclarece notoriedade IP como menção expressa em diferentes fontes, apoiando vínculo entre nome, atividade e território.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.I": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define fatores naturais DO por elementos ambientais que influenciam produto ou serviço; contexto §5º explicita espécie.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.II": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define fatores humanos DO por saber-fazer e desenvolvimento, adaptação ou aperfeiçoamento de técnicas próprias.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.III": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define qualidades mensuráveis e tecnicamente comprováveis no contexto DO, preservado nos fragmentos hierárquicos.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.9º.§5.IV": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONCEITO_IG",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Define características como propriedades inerentes ao produto ou sua cadeia no contexto DO, preservado no §5º.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.12": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO",
+        "PROCESSO_IP",
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Fechamento incorpora título seguinte, mas dispensa normativa é aplicada pelo Manual 7.1.1.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Dispensa normas gerais e técnicas comuns; o Manual 7.1.1 aplica a orientação à redação do caderno, justificando apoio direto.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.13.I": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Veda nome geográfico tornado comum para produto ou serviço; caput contextualiza irregistrabilidade no próprio registro.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.13.II": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Veda nome de variedade vegetal sob condições do inciso; interpretação direta da escolha do nome protegido.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.13.III": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Veda nome de raça animal de uso corrente ou existente no Brasil; admissibilidade do nome.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.13.IV": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "INTERPRETACAO_REQUISITO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Veda homônimo confundível com IG brasileira para produto idêntico ou afim, salvo diferenciação substancial do signo.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.15.§unico": {
+      "categoria_curadoria": "APOIO_DIRETO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DELIMITACAO_AREA",
+        "MECANISMO_CONTROLE",
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "DIREITO_USO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": false,
+      "ambiguidade": "Caput e parágrafo são autossuficientes; título seguinte incorporado não muda sentido.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Veda impedir uso por falta de vínculo e preserva no caput território, caderno e controle; apoio direto a uso e controle.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.16.II.a": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "NOME_GEOGRAFICO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige nome no caderno e remete ao art. 9º, §3º; contexto do inciso II preservado.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.16.II.b": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DESCRICAO_PRODUTO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige descrição do produto ou serviço no caderno; caput e inciso II contextualizam a alínea curta.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.16.II.c": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "DELIMITACAO_AREA"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige área no caderno nos termos do instrumento oficial VIII, sem transformar instrumento no próprio caderno.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.16.II.d": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "PROCESSO_IP"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige no caderno IP o processo pelo qual o nome se tornou conhecido; espécie expressamente IP.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.16.II.e": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CARACTERISTICAS_DO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige no caderno DO qualidades ou características territoriais, fatores e processo de obtenção ou prestação.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.16.II.f": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "MECANISMO_CONTROLE"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige mecanismo de controle sobre usuários e sobre produto ou serviço; conteúdo direto do caderno.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.16.II.g": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CONDICOES_USO"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": null,
+      "precisa_validacao_humana": true,
+      "justificativa": "Exige no caderno condições e proibições de uso da IG, com contexto completo do inciso II.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    },
+    "Portaria INPI/PR nº 04/2022::Art.16.II.h": {
+      "categoria_curadoria": "NUCLEO_NORMATIVO",
+      "estado": "ATIVO",
+      "requisitos_normativos": [
+        "CONDICOES_USO",
+        "SANCOES"
+      ],
+      "papel_documental": "CONTEUDO_CADERNO",
+      "especies_aplicaveis": [
+        "IP",
+        "DO"
+      ],
+      "protegido_por_referencia": true,
+      "ambiguidade": "Remissão à alínea g é identificada em caminho e contexto; sanções continuam eventuais.",
+      "precisa_validacao_humana": true,
+      "justificativa": "Prevê eventuais sanções relativas a condições e proibições de uso; eventualidade impede impor penalidade específica universal.",
+      "ativo_no_experimento": true,
+      "versao_corpus": "corpus_curado_estrito_v2"
+    }
+  }
+}

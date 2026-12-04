@@ -1,0 +1,4565 @@
+{
+  "paginas_manual": 110,
+  "paginas_portaria": 10,
+  "exclusoes_editoriais": [
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 1,
+      "motivo": "Capa e sumário do Manual atual; índice duplicado do corpo.",
+      "quantidade_palavras": 41
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 2,
+      "motivo": "Capa e sumário do Manual atual; índice duplicado do corpo.",
+      "quantidade_palavras": 237
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 3,
+      "motivo": "Capa e sumário do Manual atual; índice duplicado do corpo.",
+      "quantidade_palavras": 263
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 4,
+      "motivo": "Capa e sumário do Manual atual; índice duplicado do corpo.",
+      "quantidade_palavras": 166
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 5,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 5,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "4"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 5,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 6,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 6,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "5"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 6,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 7,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 7,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "6"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 7,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 8,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 8,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "7"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 8,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 9,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 9,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "8"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 9,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 10,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 10,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "9"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 10,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 11,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 11,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "10"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 11,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 12,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 12,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "11"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 12,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 13,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 13,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "12"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 13,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 14,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 14,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "13"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 14,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 15,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 15,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "14"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 15,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 16,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 16,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "15"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 16,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 17,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 17,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "16"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 17,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 18,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 18,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "17"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 18,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 19,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 19,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "18"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 19,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 20,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 20,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "19"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 20,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 21,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 21,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "20"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 21,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 22,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 22,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "21"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 22,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 23,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 23,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "22"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 23,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 24,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 24,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "23"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 24,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 25,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 25,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "24"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 25,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 26,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 26,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "25"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 26,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 27,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 27,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "26"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 27,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 28,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 28,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "27"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 28,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 29,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 29,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "28"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 29,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 30,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 30,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "29"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 30,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 31,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 31,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "30"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 31,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 32,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 32,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "31"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 32,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 33,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 33,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "32"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 33,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 34,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 34,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "33"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 34,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 35,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 35,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "34"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 35,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 36,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 36,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "35"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 36,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 37,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 37,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "36"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 37,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 38,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 38,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "37"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 38,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 39,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 39,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "38"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 39,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 40,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 40,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "39"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 40,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 41,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 41,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "40"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 41,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 42,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 42,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "41"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 42,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 43,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 43,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "42"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 43,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 44,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 44,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "43"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 44,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 45,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 45,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "44"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 45,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 46,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 46,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "45"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 46,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 47,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 47,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "46"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 47,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 48,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 48,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "47"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 48,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 49,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 49,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "48"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 49,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 50,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 50,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "49"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 50,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 51,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 51,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "50"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 51,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 52,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 52,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "51"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 52,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 53,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 53,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "52"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 53,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 54,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 54,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "53"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 54,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 55,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 55,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "54"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 55,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 56,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 56,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "55"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 56,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 57,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 57,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "56"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 57,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 58,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 58,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "57"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 58,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 59,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 59,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "58"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 59,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 60,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 60,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "59"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 60,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 61,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 61,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "60"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 61,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 62,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 62,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "61"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 62,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 63,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 63,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "62"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 63,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 64,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 64,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "63"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 64,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 65,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 65,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "64"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 65,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 66,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 66,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "65"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 66,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 67,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 67,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "66"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 67,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 68,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 68,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "67"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 68,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 69,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 69,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "68"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 69,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 70,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 70,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "69"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 70,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 71,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 71,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "70"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 71,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 72,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 72,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "71"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 72,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 73,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 73,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "72"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 73,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 74,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 74,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "73"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 74,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 75,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 75,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "74"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 75,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 76,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 76,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "75"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 76,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 77,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 77,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "76"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 77,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 78,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 78,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "77"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 78,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 79,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 79,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "78"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 79,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 80,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 80,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "79"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 80,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 81,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 81,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "80"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 81,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 82,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 82,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "81"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 82,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 83,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 83,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "82"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 83,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 84,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 84,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "83"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 84,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 85,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 85,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "84"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 85,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 86,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 86,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "85"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 86,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 87,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 87,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "86"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 87,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 88,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 88,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "87"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 88,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 89,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 89,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "88"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 89,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 90,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 90,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "89"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 90,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 91,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 91,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "90"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 91,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 92,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 92,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "91"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 92,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 93,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 93,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "92"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 93,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 94,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 94,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "93"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 94,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 95,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 95,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "94"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 95,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 96,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 96,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "95"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 96,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 97,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 97,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "96"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 97,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 98,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 98,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "97"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 98,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 99,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 99,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "98"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 99,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 100,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 100,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "99"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 100,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 101,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 101,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "100"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 101,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 102,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 102,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "101"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 102,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 103,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 103,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "102"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 103,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 104,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 104,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "103"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 104,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 105,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 105,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "104"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 105,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 106,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 106,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "105"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 106,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 107,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 107,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "106"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 107,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 108,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 108,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "107"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 108,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 109,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 109,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "108"
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "pagina": 109,
+      "motivo": "Cabeçalho editorial repetido ou número impresso da página.",
+      "texto": "ESTE TEXTO NÃO SUBSTITUI O PUBLICADO NO PORTAL DO INPI"
+    }
+  ],
+  "cobertura_textual": {
+    "manual": {
+      "palavras_extraidas_apos_exclusoes": 28755,
+      "palavras_nas_secoes": 28755,
+      "conservacao_ordenada": true
+    },
+    "portaria": {
+      "palavras_extraidas_apos_exclusoes": 4430,
+      "palavras_nas_secoes": 4430,
+      "conservacao_ordenada": true
+    }
+  },
+  "max_palavras_selecionado": 350,
+  "secoes_numeradas_manual": 84,
+  "unidades_manual": 85,
+  "inclui_introducao_manual": true,
+  "artigos_portaria": 39,
+  "inclui_preambulo_portaria": true,
+  "sobreposicao": 0,
+  "observacoes": [
+    "Cobertura das unidades reconhecidas não comprova qualidade de recuperação ou completude do parsing.",
+    "Itens e sentenças grandes são preservados e sinalizados, sem truncamento.",
+    "Seções contendo apenas títulos permanecem como chunks neste incremento.",
+    "Fragmentos do conteúdo e do contexto legal são preservados separadamente.",
+    "As razões 3, 4 e 5 caracteres/token são cenários aritméticos; não são contagens reais ou intervalos garantidos.",
+    "O custo de embeddings depende dos tokens indexados e da frequência de reindexação.",
+    "O custo da LLM depende do contexto recuperado, pergunta, instruções, histórico e resposta.",
+    "Menos chunks não garante menor custo: chunks maiores podem aumentar o contexto por consulta.",
+    "Sem modelo, tokenizer e preços definidos, não há estimativa monetária confiável.",
+    "O limite incide sobre o conteúdo; texto_recuperacao inclui contexto adicional e é medido separadamente."
+  ],
+  "inventario": [
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "introducao",
+      "titulo": "Introdução",
+      "paginas": [
+        5,
+        5
+      ],
+      "palavras_na_secao": 190,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::introducao"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1",
+      "titulo": "Disposições gerais",
+      "paginas": [
+        6,
+        6
+      ],
+      "palavras_na_secao": 3,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.1",
+      "titulo": "Normas aplicáveis às Indicações Geográficas",
+      "paginas": [
+        6,
+        6
+      ],
+      "palavras_na_secao": 223,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.2",
+      "titulo": "Meio de comunicação oficial",
+      "paginas": [
+        6,
+        6
+      ],
+      "palavras_na_secao": 75,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.3",
+      "titulo": "Meio de protocolo de pedidos e petições",
+      "paginas": [
+        6,
+        6
+      ],
+      "palavras_na_secao": 46,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.4",
+      "titulo": "Data e hora do protocolo",
+      "paginas": [
+        7,
+        7
+      ],
+      "palavras_na_secao": 85,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.5",
+      "titulo": "Legitimidade para a prática de atos",
+      "paginas": [
+        7,
+        7
+      ],
+      "palavras_na_secao": 220,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.5"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.6",
+      "titulo": "Prazos",
+      "paginas": [
+        7,
+        8
+      ],
+      "palavras_na_secao": 114,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.6"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.7",
+      "titulo": "Retribuições",
+      "paginas": [
+        8,
+        8
+      ],
+      "palavras_na_secao": 259,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.7"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.8",
+      "titulo": "Aproveitamento de atos das partes",
+      "paginas": [
+        8,
+        8
+      ],
+      "palavras_na_secao": 27,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.8"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.9",
+      "titulo": "Atendimento ao usuário",
+      "paginas": [
+        8,
+        8
+      ],
+      "palavras_na_secao": 20,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.9"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.9.1",
+      "titulo": "Atendimento virtual",
+      "paginas": [
+        8,
+        9
+      ],
+      "palavras_na_secao": 233,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.9.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.9.2",
+      "titulo": "Atendimento presencial",
+      "paginas": [
+        9,
+        10
+      ],
+      "palavras_na_secao": 394,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.9.2.parte_01",
+        "Manual de Indicações Geográficas::1.9.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "1.10",
+      "titulo": "Acesso à informação",
+      "paginas": [
+        10,
+        10
+      ],
+      "palavras_na_secao": 139,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::1.10"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2",
+      "titulo": "Indicação Geográfica e espécies de registro",
+      "paginas": [
+        11,
+        11
+      ],
+      "palavras_na_secao": 7,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2.1",
+      "titulo": "Indicação Geográfica",
+      "paginas": [
+        11,
+        11
+      ],
+      "palavras_na_secao": 188,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2.2",
+      "titulo": "Indicação de Procedência – IP",
+      "paginas": [
+        11,
+        13
+      ],
+      "palavras_na_secao": 493,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2.2.parte_01",
+        "Manual de Indicações Geográficas::2.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2.3",
+      "titulo": "Denominação de Origem – DO",
+      "paginas": [
+        13,
+        16
+      ],
+      "palavras_na_secao": 969,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2.3.parte_01",
+        "Manual de Indicações Geográficas::2.3.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 1
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2.4",
+      "titulo": "Natureza do registro",
+      "paginas": [
+        16,
+        17
+      ],
+      "palavras_na_secao": 100,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2.4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2.5",
+      "titulo": "Diferenciação entre sinais distintivos",
+      "paginas": [
+        17,
+        19
+      ],
+      "palavras_na_secao": 462,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2.5.parte_01",
+        "Manual de Indicações Geográficas::2.5.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2.6",
+      "titulo": "Produto e serviço",
+      "paginas": [
+        20,
+        20
+      ],
+      "palavras_na_secao": 4,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2.6"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2.6.1",
+      "titulo": "Produto",
+      "paginas": [
+        20,
+        23
+      ],
+      "palavras_na_secao": 735,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2.6.1.parte_01",
+        "Manual de Indicações Geográficas::2.6.1.parte_02",
+        "Manual de Indicações Geográficas::2.6.1.parte_03"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "2.6.2",
+      "titulo": "Serviço",
+      "paginas": [
+        23,
+        25
+      ],
+      "palavras_na_secao": 522,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::2.6.2.parte_01",
+        "Manual de Indicações Geográficas::2.6.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "3",
+      "titulo": "Nome geográfico e seu gentílico",
+      "paginas": [
+        26,
+        26
+      ],
+      "palavras_na_secao": 6,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "3.1",
+      "titulo": "Conceitos",
+      "paginas": [
+        26,
+        31
+      ],
+      "palavras_na_secao": 1163,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::3.1.parte_01",
+        "Manual de Indicações Geográficas::3.1.parte_02",
+        "Manual de Indicações Geográficas::3.1.parte_03",
+        "Manual de Indicações Geográficas::3.1.parte_04"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 2
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "3.2",
+      "titulo": "Orientações gerais para a escolha do nome geográfico",
+      "paginas": [
+        31,
+        33
+      ],
+      "palavras_na_secao": 375,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::3.2.parte_01",
+        "Manual de Indicações Geográficas::3.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "3.2.1",
+      "titulo": "Orientações para IP",
+      "paginas": [
+        33,
+        35
+      ],
+      "palavras_na_secao": 556,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::3.2.1.parte_01",
+        "Manual de Indicações Geográficas::3.2.1.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "3.2.2",
+      "titulo": "Orientações para DO",
+      "paginas": [
+        35,
+        37
+      ],
+      "palavras_na_secao": 653,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::3.2.2.parte_01",
+        "Manual de Indicações Geográficas::3.2.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "4",
+      "titulo": "Representação da Indicação Geográfica",
+      "paginas": [
+        38,
+        43
+      ],
+      "palavras_na_secao": 885,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::4.parte_01",
+        "Manual de Indicações Geográficas::4.parte_02",
+        "Manual de Indicações Geográficas::4.parte_03"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "4.1",
+      "titulo": "Orientações quanto à constituição da representação da Indicação Geográfica",
+      "paginas": [
+        43,
+        46
+      ],
+      "palavras_na_secao": 302,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::4.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "5",
+      "titulo": "Termos não suscetíveis de registro como indicação geográfica",
+      "paginas": [
+        47,
+        47
+      ],
+      "palavras_na_secao": 173,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::5"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "5.1",
+      "titulo": "Termos de uso comum",
+      "paginas": [
+        47,
+        48
+      ],
+      "palavras_na_secao": 254,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::5.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "5.2",
+      "titulo": "Variedade vegetal",
+      "paginas": [
+        48,
+        49
+      ],
+      "palavras_na_secao": 380,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::5.2.parte_01",
+        "Manual de Indicações Geográficas::5.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "5.3",
+      "titulo": "Nome de raça animal",
+      "paginas": [
+        49,
+        50
+      ],
+      "palavras_na_secao": 168,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::5.3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "5.4",
+      "titulo": "Homônimo",
+      "paginas": [
+        50,
+        52
+      ],
+      "palavras_na_secao": 485,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::5.4.parte_01",
+        "Manual de Indicações Geográficas::5.4.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "6",
+      "titulo": "Requerentes e usuários do registro",
+      "paginas": [
+        53,
+        53
+      ],
+      "palavras_na_secao": 6,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::6"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "6.1",
+      "titulo": "Requerente do registro",
+      "paginas": [
+        53,
+        53
+      ],
+      "palavras_na_secao": 45,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::6.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "6.1.1",
+      "titulo": "Substituto processual",
+      "paginas": [
+        53,
+        57
+      ],
+      "palavras_na_secao": 1064,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::6.1.1.parte_01",
+        "Manual de Indicações Geográficas::6.1.1.parte_02",
+        "Manual de Indicações Geográficas::6.1.1.parte_03"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 1
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "6.1.2",
+      "titulo": "Único produtor ou prestador de serviço",
+      "paginas": [
+        57,
+        58
+      ],
+      "palavras_na_secao": 276,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::6.1.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "6.1.3",
+      "titulo": "Requerente estrangeiro",
+      "paginas": [
+        58,
+        59
+      ],
+      "palavras_na_secao": 145,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::6.1.3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "6.2",
+      "titulo": "Usuário do registro",
+      "paginas": [
+        59,
+        61
+      ],
+      "palavras_na_secao": 739,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::6.2.parte_01",
+        "Manual de Indicações Geográficas::6.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 1
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7",
+      "titulo": "Documentação do pedido de registro de Indicação Geográfica",
+      "paginas": [
+        62,
+        62
+      ],
+      "palavras_na_secao": 263,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1",
+      "titulo": "Requerente nacional",
+      "paginas": [
+        62,
+        63
+      ],
+      "palavras_na_secao": 305,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1.1",
+      "titulo": "Caderno de especificações técnicas",
+      "paginas": [
+        63,
+        71
+      ],
+      "palavras_na_secao": 2594,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1.1.intro.contexto",
+        "Manual de Indicações Geográficas::7.1.1.intro.requisitos",
+        "Manual de Indicações Geográficas::7.1.1.intro.orientacoes",
+        "Manual de Indicações Geográficas::7.1.1.a",
+        "Manual de Indicações Geográficas::7.1.1.b",
+        "Manual de Indicações Geográficas::7.1.1.c",
+        "Manual de Indicações Geográficas::7.1.1.d",
+        "Manual de Indicações Geográficas::7.1.1.e",
+        "Manual de Indicações Geográficas::7.1.1.f.finalidade_condicoes",
+        "Manual de Indicações Geográficas::7.1.1.f.tipos",
+        "Manual de Indicações Geográficas::7.1.1.f.configuracao_custos",
+        "Manual de Indicações Geográficas::7.1.1.f.estrutura_controle",
+        "Manual de Indicações Geográficas::7.1.1.g",
+        "Manual de Indicações Geográficas::7.1.1.h"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1.2",
+      "titulo": "Procuração",
+      "paginas": [
+        71,
+        71
+      ],
+      "palavras_na_secao": 179,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1.3",
+      "titulo": "Comprovação da legitimidade do requerente",
+      "paginas": [
+        72,
+        76
+      ],
+      "palavras_na_secao": 1260,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1.3.parte_01",
+        "Manual de Indicações Geográficas::7.1.3.parte_02",
+        "Manual de Indicações Geográficas::7.1.3.parte_03"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 1
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1.4",
+      "titulo": "Documentos que comprovem que o nome geográfico se tornou conhecido, no caso de IP",
+      "paginas": [
+        76,
+        77
+      ],
+      "palavras_na_secao": 449,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1.4.parte_01",
+        "Manual de Indicações Geográficas::7.1.4.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1.5",
+      "titulo": "Documentos que comprovem a influência do meio geográfico nas qualidades ou características do produto ou serviço, no caso de DO",
+      "paginas": [
+        77,
+        79
+      ],
+      "palavras_na_secao": 732,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1.5.parte_01",
+        "Manual de Indicações Geográficas::7.1.5.parte_02",
+        "Manual de Indicações Geográficas::7.1.5.parte_03"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 1
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1.6",
+      "titulo": "Instrumento oficial que delimita a área geográfica",
+      "paginas": [
+        79,
+        83
+      ],
+      "palavras_na_secao": 1466,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1.6.parte_01",
+        "Manual de Indicações Geográficas::7.1.6.parte_02",
+        "Manual de Indicações Geográficas::7.1.6.parte_03",
+        "Manual de Indicações Geográficas::7.1.6.parte_04",
+        "Manual de Indicações Geográficas::7.1.6.parte_05"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1.7",
+      "titulo": "Representação da IG",
+      "paginas": [
+        83,
+        83
+      ],
+      "palavras_na_secao": 79,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1.7"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.1.8",
+      "titulo": "Outros documentos",
+      "paginas": [
+        84,
+        84
+      ],
+      "palavras_na_secao": 102,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.1.8"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.2",
+      "titulo": "Requerente estrangeiro",
+      "paginas": [
+        84,
+        85
+      ],
+      "palavras_na_secao": 215,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.2.1",
+      "titulo": "Procuração",
+      "paginas": [
+        85,
+        85
+      ],
+      "palavras_na_secao": 51,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.2.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.2.2",
+      "titulo": "Requerente estrangeiro originário de país sem reciprocidade de tratamento com o Brasil",
+      "paginas": [
+        85,
+        85
+      ],
+      "palavras_na_secao": 285,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.2.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "7.2.3",
+      "titulo": "Requerente estrangeiro originário de país com reciprocidade de tratamento com o Brasil",
+      "paginas": [
+        85,
+        86
+      ],
+      "palavras_na_secao": 121,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::7.2.3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8",
+      "titulo": "Fluxo do Pedido de Indicação Geográfica",
+      "paginas": [
+        87,
+        88
+      ],
+      "palavras_na_secao": 200,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.1",
+      "titulo": "Depósito",
+      "paginas": [
+        88,
+        89
+      ],
+      "palavras_na_secao": 180,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.2",
+      "titulo": "Exame",
+      "paginas": [
+        89,
+        89
+      ],
+      "palavras_na_secao": 237,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.2.1",
+      "titulo": "Exigência",
+      "paginas": [
+        90,
+        93
+      ],
+      "palavras_na_secao": 1334,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.2.1.parte_01",
+        "Manual de Indicações Geográficas::8.2.1.parte_02",
+        "Manual de Indicações Geográficas::8.2.1.parte_03",
+        "Manual de Indicações Geográficas::8.2.1.parte_04"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.2.2",
+      "titulo": "Devolução de prazo",
+      "paginas": [
+        94,
+        95
+      ],
+      "palavras_na_secao": 459,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.2.2.parte_01",
+        "Manual de Indicações Geográficas::8.2.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.2.3",
+      "titulo": "Arquivamento",
+      "paginas": [
+        95,
+        95
+      ],
+      "palavras_na_secao": 106,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.2.3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.2.4",
+      "titulo": "Sobrestamento",
+      "paginas": [
+        95,
+        95
+      ],
+      "palavras_na_secao": 42,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.2.4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.3",
+      "titulo": "Manifestação de terceiros",
+      "paginas": [
+        95,
+        96
+      ],
+      "palavras_na_secao": 279,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.4",
+      "titulo": "Decisão",
+      "paginas": [
+        96,
+        96
+      ],
+      "palavras_na_secao": 34,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.4.1",
+      "titulo": "Concessão e expedição de certificado",
+      "paginas": [
+        96,
+        96
+      ],
+      "palavras_na_secao": 116,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.4.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.4.2",
+      "titulo": "Indeferimento",
+      "paginas": [
+        97,
+        97
+      ],
+      "palavras_na_secao": 267,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.4.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "8.5",
+      "titulo": "Recurso",
+      "paginas": [
+        97,
+        98
+      ],
+      "palavras_na_secao": 311,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::8.5"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9",
+      "titulo": "Alteração de registro",
+      "paginas": [
+        99,
+        99
+      ],
+      "palavras_na_secao": 131,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.1",
+      "titulo": "Itens passíveis de alteração",
+      "paginas": [
+        99,
+        99
+      ],
+      "palavras_na_secao": 88,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.2",
+      "titulo": "Condições gerais",
+      "paginas": [
+        99,
+        101
+      ],
+      "palavras_na_secao": 570,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.2.parte_01",
+        "Manual de Indicações Geográficas::9.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 1
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.3",
+      "titulo": "Documentação geral",
+      "paginas": [
+        101,
+        101
+      ],
+      "palavras_na_secao": 180,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.4",
+      "titulo": "Legitimidade",
+      "paginas": [
+        101,
+        102
+      ],
+      "palavras_na_secao": 220,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.5",
+      "titulo": "Alteração do nome geográfico",
+      "paginas": [
+        102,
+        102
+      ],
+      "palavras_na_secao": 42,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.5"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.5.1",
+      "titulo": "Documentação específica",
+      "paginas": [
+        102,
+        102
+      ],
+      "palavras_na_secao": 141,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.5.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.5.2",
+      "titulo": "Condições específicas",
+      "paginas": [
+        102,
+        104
+      ],
+      "palavras_na_secao": 487,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.5.2.parte_01",
+        "Manual de Indicações Geográficas::9.5.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 1
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.6",
+      "titulo": "Alteração da área geográfica",
+      "paginas": [
+        104,
+        104
+      ],
+      "palavras_na_secao": 29,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.6"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.6.1",
+      "titulo": "Documentação específica",
+      "paginas": [
+        104,
+        104
+      ],
+      "palavras_na_secao": 38,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.6.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.6.2",
+      "titulo": "Condições específicas",
+      "paginas": [
+        104,
+        105
+      ],
+      "palavras_na_secao": 415,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.6.2.parte_01",
+        "Manual de Indicações Geográficas::9.6.2.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.7",
+      "titulo": "Alteração do caderno de especificações técnicas",
+      "paginas": [
+        105,
+        105
+      ],
+      "palavras_na_secao": 26,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.7"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.7.1",
+      "titulo": "Quesitos passíveis de alteração",
+      "paginas": [
+        106,
+        106
+      ],
+      "palavras_na_secao": 298,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.7.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.7.2",
+      "titulo": "Condições específicas",
+      "paginas": [
+        107,
+        107
+      ],
+      "palavras_na_secao": 227,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.7.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.8",
+      "titulo": "Alteração de espécie",
+      "paginas": [
+        107,
+        107
+      ],
+      "palavras_na_secao": 31,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.8"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.8.1",
+      "titulo": "Documentação específica",
+      "paginas": [
+        107,
+        108
+      ],
+      "palavras_na_secao": 309,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.8.1"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.8.2",
+      "titulo": "Condições específicas",
+      "paginas": [
+        108,
+        109
+      ],
+      "palavras_na_secao": 145,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.8.2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Manual de Indicações Geográficas",
+      "identificador": "9.9",
+      "titulo": "Fluxo do pedido de alteração de registro",
+      "paginas": [
+        109,
+        110
+      ],
+      "palavras_na_secao": 529,
+      "ids_chunks": [
+        "Manual de Indicações Geográficas::9.9.parte_01",
+        "Manual de Indicações Geográficas::9.9.parte_02"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "preambulo",
+      "titulo": "Preâmbulo",
+      "paginas": [
+        1,
+        1
+      ],
+      "palavras_na_secao": 128,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::preambulo"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 1º",
+      "titulo": null,
+      "paginas": [
+        1,
+        1
+      ],
+      "palavras_na_secao": 153,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.1º.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 2º",
+      "titulo": null,
+      "paginas": [
+        1,
+        1
+      ],
+      "palavras_na_secao": 59,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.2º.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 3º",
+      "titulo": null,
+      "paginas": [
+        2,
+        2
+      ],
+      "palavras_na_secao": 37,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.3º"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 4º",
+      "titulo": null,
+      "paginas": [
+        2,
+        2
+      ],
+      "palavras_na_secao": 37,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.4º"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 5º",
+      "titulo": null,
+      "paginas": [
+        2,
+        2
+      ],
+      "palavras_na_secao": 61,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.5º.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 6º",
+      "titulo": null,
+      "paginas": [
+        2,
+        2
+      ],
+      "palavras_na_secao": 176,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.6º.§1",
+        "Portaria INPI/PR nº 04/2022::Art.6º.§2",
+        "Portaria INPI/PR nº 04/2022::Art.6º.§3",
+        "Portaria INPI/PR nº 04/2022::Art.6º.§4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 7º",
+      "titulo": null,
+      "paginas": [
+        2,
+        2
+      ],
+      "palavras_na_secao": 40,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.7º.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 8º",
+      "titulo": null,
+      "paginas": [
+        2,
+        2
+      ],
+      "palavras_na_secao": 16,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.8º"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 9º",
+      "titulo": null,
+      "paginas": [
+        2,
+        3
+      ],
+      "palavras_na_secao": 295,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.9º.§1",
+        "Portaria INPI/PR nº 04/2022::Art.9º.§2",
+        "Portaria INPI/PR nº 04/2022::Art.9º.§3",
+        "Portaria INPI/PR nº 04/2022::Art.9º.§4",
+        "Portaria INPI/PR nº 04/2022::Art.9º.§5.I",
+        "Portaria INPI/PR nº 04/2022::Art.9º.§5.II",
+        "Portaria INPI/PR nº 04/2022::Art.9º.§5.III",
+        "Portaria INPI/PR nº 04/2022::Art.9º.§5.IV"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 10.",
+      "titulo": null,
+      "paginas": [
+        3,
+        3
+      ],
+      "palavras_na_secao": 50,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.10.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 11.",
+      "titulo": null,
+      "paginas": [
+        3,
+        3
+      ],
+      "palavras_na_secao": 33,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.11"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 12.",
+      "titulo": null,
+      "paginas": [
+        3,
+        3
+      ],
+      "palavras_na_secao": 45,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.12"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 13.",
+      "titulo": null,
+      "paginas": [
+        3,
+        3
+      ],
+      "palavras_na_secao": 123,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.13.I",
+        "Portaria INPI/PR nº 04/2022::Art.13.II",
+        "Portaria INPI/PR nº 04/2022::Art.13.III",
+        "Portaria INPI/PR nº 04/2022::Art.13.IV"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 14.",
+      "titulo": null,
+      "paginas": [
+        3,
+        4
+      ],
+      "palavras_na_secao": 142,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.14.§1",
+        "Portaria INPI/PR nº 04/2022::Art.14.§2",
+        "Portaria INPI/PR nº 04/2022::Art.14.§3",
+        "Portaria INPI/PR nº 04/2022::Art.14.§4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 15.",
+      "titulo": null,
+      "paginas": [
+        4,
+        4
+      ],
+      "palavras_na_secao": 61,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.15.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 16.",
+      "titulo": null,
+      "paginas": [
+        4,
+        5
+      ],
+      "palavras_na_secao": 677,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.16.I",
+        "Portaria INPI/PR nº 04/2022::Art.16.II.a",
+        "Portaria INPI/PR nº 04/2022::Art.16.II.b",
+        "Portaria INPI/PR nº 04/2022::Art.16.II.c",
+        "Portaria INPI/PR nº 04/2022::Art.16.II.d",
+        "Portaria INPI/PR nº 04/2022::Art.16.II.e",
+        "Portaria INPI/PR nº 04/2022::Art.16.II.f",
+        "Portaria INPI/PR nº 04/2022::Art.16.II.g",
+        "Portaria INPI/PR nº 04/2022::Art.16.II.h",
+        "Portaria INPI/PR nº 04/2022::Art.16.III",
+        "Portaria INPI/PR nº 04/2022::Art.16.IV",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.a.1",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.a.2",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.a.3",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.a.4",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.a.5",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.b",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.c",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.d",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.e",
+        "Portaria INPI/PR nº 04/2022::Art.16.V.f",
+        "Portaria INPI/PR nº 04/2022::Art.16.VI",
+        "Portaria INPI/PR nº 04/2022::Art.16.VII.a",
+        "Portaria INPI/PR nº 04/2022::Art.16.VII.b",
+        "Portaria INPI/PR nº 04/2022::Art.16.VII.c",
+        "Portaria INPI/PR nº 04/2022::Art.16.VIII.a",
+        "Portaria INPI/PR nº 04/2022::Art.16.VIII.b",
+        "Portaria INPI/PR nº 04/2022::Art.16.VIII.c",
+        "Portaria INPI/PR nº 04/2022::Art.16.IX",
+        "Portaria INPI/PR nº 04/2022::Art.16.§1",
+        "Portaria INPI/PR nº 04/2022::Art.16.§2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 17.",
+      "titulo": null,
+      "paginas": [
+        5,
+        5
+      ],
+      "palavras_na_secao": 101,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.17.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 18.",
+      "titulo": null,
+      "paginas": [
+        5,
+        5
+      ],
+      "palavras_na_secao": 26,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.18"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 19.",
+      "titulo": null,
+      "paginas": [
+        5,
+        6
+      ],
+      "palavras_na_secao": 107,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.19.§1",
+        "Portaria INPI/PR nº 04/2022::Art.19.§2",
+        "Portaria INPI/PR nº 04/2022::Art.19.§3",
+        "Portaria INPI/PR nº 04/2022::Art.19.§4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 20.",
+      "titulo": null,
+      "paginas": [
+        6,
+        6
+      ],
+      "palavras_na_secao": 131,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.20.§1",
+        "Portaria INPI/PR nº 04/2022::Art.20.§2",
+        "Portaria INPI/PR nº 04/2022::Art.20.§3",
+        "Portaria INPI/PR nº 04/2022::Art.20.§4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 21.",
+      "titulo": null,
+      "paginas": [
+        6,
+        6
+      ],
+      "palavras_na_secao": 96,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.21.§1",
+        "Portaria INPI/PR nº 04/2022::Art.21.§2",
+        "Portaria INPI/PR nº 04/2022::Art.21.§3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art.  22.",
+      "titulo": null,
+      "paginas": [
+        6,
+        6
+      ],
+      "palavras_na_secao": 86,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.22.§1",
+        "Portaria INPI/PR nº 04/2022::Art.22.§2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 23.",
+      "titulo": null,
+      "paginas": [
+        6,
+        6
+      ],
+      "palavras_na_secao": 103,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.23.I",
+        "Portaria INPI/PR nº 04/2022::Art.23.II",
+        "Portaria INPI/PR nº 04/2022::Art.23.III",
+        "Portaria INPI/PR nº 04/2022::Art.23.IV",
+        "Portaria INPI/PR nº 04/2022::Art.23.§1",
+        "Portaria INPI/PR nº 04/2022::Art.23.§2",
+        "Portaria INPI/PR nº 04/2022::Art.23.§3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 24.",
+      "titulo": null,
+      "paginas": [
+        6,
+        7
+      ],
+      "palavras_na_secao": 312,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.24.I",
+        "Portaria INPI/PR nº 04/2022::Art.24.II",
+        "Portaria INPI/PR nº 04/2022::Art.24.III",
+        "Portaria INPI/PR nº 04/2022::Art.24.IV",
+        "Portaria INPI/PR nº 04/2022::Art.24.V",
+        "Portaria INPI/PR nº 04/2022::Art.24.VI",
+        "Portaria INPI/PR nº 04/2022::Art.24.§1",
+        "Portaria INPI/PR nº 04/2022::Art.24.§2",
+        "Portaria INPI/PR nº 04/2022::Art.24.§3.I",
+        "Portaria INPI/PR nº 04/2022::Art.24.§3.II",
+        "Portaria INPI/PR nº 04/2022::Art.24.§4",
+        "Portaria INPI/PR nº 04/2022::Art.24.§5"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 25.",
+      "titulo": null,
+      "paginas": [
+        7,
+        7
+      ],
+      "palavras_na_secao": 132,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.25.I",
+        "Portaria INPI/PR nº 04/2022::Art.25.II",
+        "Portaria INPI/PR nº 04/2022::Art.25.§1.I",
+        "Portaria INPI/PR nº 04/2022::Art.25.§1.II",
+        "Portaria INPI/PR nº 04/2022::Art.25.§2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 26.",
+      "titulo": null,
+      "paginas": [
+        7,
+        8
+      ],
+      "palavras_na_secao": 184,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.26.§1",
+        "Portaria INPI/PR nº 04/2022::Art.26.§2",
+        "Portaria INPI/PR nº 04/2022::Art.26.§3",
+        "Portaria INPI/PR nº 04/2022::Art.26.§4"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 27.",
+      "titulo": null,
+      "paginas": [
+        8,
+        8
+      ],
+      "palavras_na_secao": 149,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.27.I",
+        "Portaria INPI/PR nº 04/2022::Art.27.II",
+        "Portaria INPI/PR nº 04/2022::Art.27.III",
+        "Portaria INPI/PR nº 04/2022::Art.27.IV",
+        "Portaria INPI/PR nº 04/2022::Art.27.V",
+        "Portaria INPI/PR nº 04/2022::Art.27.VI",
+        "Portaria INPI/PR nº 04/2022::Art.27.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 28.",
+      "titulo": null,
+      "paginas": [
+        8,
+        8
+      ],
+      "palavras_na_secao": 83,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.28.§1",
+        "Portaria INPI/PR nº 04/2022::Art.28.§2",
+        "Portaria INPI/PR nº 04/2022::Art.28.§3"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 29.",
+      "titulo": null,
+      "paginas": [
+        8,
+        9
+      ],
+      "palavras_na_secao": 155,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.29.I",
+        "Portaria INPI/PR nº 04/2022::Art.29.II.a",
+        "Portaria INPI/PR nº 04/2022::Art.29.II.b",
+        "Portaria INPI/PR nº 04/2022::Art.29.II.c",
+        "Portaria INPI/PR nº 04/2022::Art.29.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 30.",
+      "titulo": null,
+      "paginas": [
+        9,
+        9
+      ],
+      "palavras_na_secao": 62,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.30.§1",
+        "Portaria INPI/PR nº 04/2022::Art.30.§2"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 31.",
+      "titulo": null,
+      "paginas": [
+        9,
+        9
+      ],
+      "palavras_na_secao": 61,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.31.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 32.",
+      "titulo": null,
+      "paginas": [
+        9,
+        9
+      ],
+      "palavras_na_secao": 91,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.32.I",
+        "Portaria INPI/PR nº 04/2022::Art.32.II",
+        "Portaria INPI/PR nº 04/2022::Art.32.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 33.",
+      "titulo": null,
+      "paginas": [
+        9,
+        9
+      ],
+      "palavras_na_secao": 42,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.33"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 34.",
+      "titulo": null,
+      "paginas": [
+        9,
+        9
+      ],
+      "palavras_na_secao": 45,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.34"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 35.",
+      "titulo": null,
+      "paginas": [
+        9,
+        9
+      ],
+      "palavras_na_secao": 78,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.35.§unico"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 36.",
+      "titulo": null,
+      "paginas": [
+        10,
+        10
+      ],
+      "palavras_na_secao": 53,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.36"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 37.",
+      "titulo": null,
+      "paginas": [
+        10,
+        10
+      ],
+      "palavras_na_secao": 37,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.37"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 38.",
+      "titulo": null,
+      "paginas": [
+        10,
+        10
+      ],
+      "palavras_na_secao": 58,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.38.I",
+        "Portaria INPI/PR nº 04/2022::Art.38.II",
+        "Portaria INPI/PR nº 04/2022::Art.38.III",
+        "Portaria INPI/PR nº 04/2022::Art.38.IV"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    },
+    {
+      "fonte": "Portaria INPI/PR nº 04/2022",
+      "identificador": "Art. 39.",
+      "titulo": null,
+      "paginas": [
+        10,
+        10
+      ],
+      "palavras_na_secao": 105,
+      "ids_chunks": [
+        "Portaria INPI/PR nº 04/2022::Art.39"
+      ],
+      "situacao": "PROCESSADA",
+      "quantidade_acima_limite": 0
+    }
+  ],
+  "comparacoes": [
+    {
+      "quantidade_chunks": 299,
+      "max_palavras": 250,
+      "conteudo": {
+        "total_palavras": 32082,
+        "total_caracteres": 207061,
+        "minimo_palavras": 3,
+        "mediana_palavras": 45,
+        "p95_palavras": 249,
+        "maximo_palavras": 780,
+        "quantidade_acima_limite": 13,
+        "cenarios_tokens_por_caracteres": {
+          "3": 69118,
+          "4": 51872,
+          "5": 41530
+        }
+      },
+      "texto_recuperacao": {
+        "total_palavras": 38371,
+        "total_caracteres": 249529,
+        "minimo_palavras": 11,
+        "mediana_palavras": 69,
+        "p95_palavras": 274,
+        "maximo_palavras": 798,
+        "quantidade_acima_limite": 47,
+        "cenarios_tokens_por_caracteres": {
+          "3": 83278,
+          "4": 62493,
+          "5": 50027
+        }
+      },
+      "caracteres_adicionados_pelo_contexto": 42468,
+      "pendencias": [
+        {
+          "id_chunk": "Manual de Indicações Geográficas::2.2.parte_02",
+          "palavras": 280,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::2.3.parte_02",
+          "palavras": 780,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::3.1.parte_02",
+          "palavras": 498,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::3.1.parte_04",
+          "palavras": 424,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::4.parte_04",
+          "palavras": 338,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::5.2.parte_02",
+          "palavras": 274,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::6.1.1.parte_04",
+          "palavras": 539,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::6.2.parte_02",
+          "palavras": 688,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::7.1.1.f.configuracao_custos.parte_02",
+          "palavras": 257,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::7.1.3.parte_04",
+          "palavras": 714,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::7.1.5.parte_02",
+          "palavras": 504,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::9.2.parte_02",
+          "palavras": 382,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::9.5.2.parte_02",
+          "palavras": 463,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        }
+      ],
+      "por_fonte": {
+        "Manual de Indicações Geográficas": {
+          "quantidade_chunks": 162,
+          "max_palavras": 250,
+          "conteudo": {
+            "total_palavras": 28742,
+            "total_caracteres": 184418,
+            "minimo_palavras": 3,
+            "mediana_palavras": 188.5,
+            "p95_palavras": 382,
+            "maximo_palavras": 780,
+            "quantidade_acima_limite": 13,
+            "cenarios_tokens_por_caracteres": {
+              "3": 61527,
+              "4": 46162,
+              "5": 36948
+            }
+          },
+          "texto_recuperacao": {
+            "total_palavras": 31664,
+            "total_caracteres": 206041,
+            "minimo_palavras": 11,
+            "mediana_palavras": 205.0,
+            "p95_palavras": 394,
+            "maximo_palavras": 798,
+            "quantidade_acima_limite": 47,
+            "cenarios_tokens_por_caracteres": {
+              "3": 68735,
+              "4": 51570,
+              "5": 41274
+            }
+          },
+          "caracteres_adicionados_pelo_contexto": 21623,
+          "pendencias": [
+            {
+              "id_chunk": "Manual de Indicações Geográficas::2.2.parte_02",
+              "palavras": 280,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::2.3.parte_02",
+              "palavras": 780,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::3.1.parte_02",
+              "palavras": 498,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::3.1.parte_04",
+              "palavras": 424,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::4.parte_04",
+              "palavras": 338,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::5.2.parte_02",
+              "palavras": 274,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::6.1.1.parte_04",
+              "palavras": 539,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::6.2.parte_02",
+              "palavras": 688,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::7.1.1.f.configuracao_custos.parte_02",
+              "palavras": 257,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::7.1.3.parte_04",
+              "palavras": 714,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::7.1.5.parte_02",
+              "palavras": 504,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::9.2.parte_02",
+              "palavras": 382,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::9.5.2.parte_02",
+              "palavras": 463,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            }
+          ]
+        },
+        "Portaria INPI/PR nº 04/2022": {
+          "quantidade_chunks": 137,
+          "max_palavras": 250,
+          "conteudo": {
+            "total_palavras": 3340,
+            "total_caracteres": 22643,
+            "minimo_palavras": 5,
+            "mediana_palavras": 22,
+            "p95_palavras": 51,
+            "maximo_palavras": 128,
+            "quantidade_acima_limite": 0,
+            "cenarios_tokens_por_caracteres": {
+              "3": 7591,
+              "4": 5710,
+              "5": 4582
+            }
+          },
+          "texto_recuperacao": {
+            "total_palavras": 6707,
+            "total_caracteres": 43488,
+            "minimo_palavras": 16,
+            "mediana_palavras": 48,
+            "p95_palavras": 82,
+            "maximo_palavras": 153,
+            "quantidade_acima_limite": 0,
+            "cenarios_tokens_por_caracteres": {
+              "3": 14543,
+              "4": 10923,
+              "5": 8753
+            }
+          },
+          "caracteres_adicionados_pelo_contexto": 20845,
+          "pendencias": []
+        }
+      }
+    },
+    {
+      "quantidade_chunks": 272,
+      "max_palavras": 350,
+      "conteudo": {
+        "total_palavras": 32082,
+        "total_caracteres": 207102,
+        "minimo_palavras": 3,
+        "mediana_palavras": 39.0,
+        "p95_palavras": 344,
+        "maximo_palavras": 780,
+        "quantidade_acima_limite": 9,
+        "cenarios_tokens_por_caracteres": {
+          "3": 69123,
+          "4": 51870,
+          "5": 41527
+        }
+      },
+      "texto_recuperacao": {
+        "total_palavras": 37865,
+        "total_caracteres": 245581,
+        "minimo_palavras": 11,
+        "mediana_palavras": 64.5,
+        "p95_palavras": 365,
+        "maximo_palavras": 798,
+        "quantidade_acima_limite": 24,
+        "cenarios_tokens_por_caracteres": {
+          "3": 81953,
+          "4": 61496,
+          "5": 49227
+        }
+      },
+      "caracteres_adicionados_pelo_contexto": 38479,
+      "pendencias": [
+        {
+          "id_chunk": "Manual de Indicações Geográficas::2.3.parte_02",
+          "palavras": 780,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::3.1.parte_02",
+          "palavras": 498,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::3.1.parte_04",
+          "palavras": 424,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::6.1.1.parte_03",
+          "palavras": 539,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::6.2.parte_02",
+          "palavras": 688,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::7.1.3.parte_03",
+          "palavras": 714,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::7.1.5.parte_02",
+          "palavras": 504,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::9.2.parte_02",
+          "palavras": 382,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::9.5.2.parte_02",
+          "palavras": 463,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        }
+      ],
+      "por_fonte": {
+        "Manual de Indicações Geográficas": {
+          "quantidade_chunks": 135,
+          "max_palavras": 350,
+          "conteudo": {
+            "total_palavras": 28742,
+            "total_caracteres": 184459,
+            "minimo_palavras": 3,
+            "mediana_palavras": 200,
+            "p95_palavras": 463,
+            "maximo_palavras": 780,
+            "quantidade_acima_limite": 9,
+            "cenarios_tokens_por_caracteres": {
+              "3": 61532,
+              "4": 46160,
+              "5": 36945
+            }
+          },
+          "texto_recuperacao": {
+            "total_palavras": 31158,
+            "total_caracteres": 202093,
+            "minimo_palavras": 11,
+            "mediana_palavras": 215,
+            "p95_palavras": 480,
+            "maximo_palavras": 798,
+            "quantidade_acima_limite": 24,
+            "cenarios_tokens_por_caracteres": {
+              "3": 67410,
+              "4": 50573,
+              "5": 40474
+            }
+          },
+          "caracteres_adicionados_pelo_contexto": 17634,
+          "pendencias": [
+            {
+              "id_chunk": "Manual de Indicações Geográficas::2.3.parte_02",
+              "palavras": 780,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::3.1.parte_02",
+              "palavras": 498,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::3.1.parte_04",
+              "palavras": 424,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::6.1.1.parte_03",
+              "palavras": 539,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::6.2.parte_02",
+              "palavras": 688,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::7.1.3.parte_03",
+              "palavras": 714,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::7.1.5.parte_02",
+              "palavras": 504,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::9.2.parte_02",
+              "palavras": 382,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::9.5.2.parte_02",
+              "palavras": 463,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            }
+          ]
+        },
+        "Portaria INPI/PR nº 04/2022": {
+          "quantidade_chunks": 137,
+          "max_palavras": 350,
+          "conteudo": {
+            "total_palavras": 3340,
+            "total_caracteres": 22643,
+            "minimo_palavras": 5,
+            "mediana_palavras": 22,
+            "p95_palavras": 51,
+            "maximo_palavras": 128,
+            "quantidade_acima_limite": 0,
+            "cenarios_tokens_por_caracteres": {
+              "3": 7591,
+              "4": 5710,
+              "5": 4582
+            }
+          },
+          "texto_recuperacao": {
+            "total_palavras": 6707,
+            "total_caracteres": 43488,
+            "minimo_palavras": 16,
+            "mediana_palavras": 48,
+            "p95_palavras": 82,
+            "maximo_palavras": 153,
+            "quantidade_acima_limite": 0,
+            "cenarios_tokens_por_caracteres": {
+              "3": 14543,
+              "4": 10923,
+              "5": 8753
+            }
+          },
+          "caracteres_adicionados_pelo_contexto": 20845,
+          "pendencias": []
+        }
+      }
+    },
+    {
+      "quantidade_chunks": 256,
+      "max_palavras": 500,
+      "conteudo": {
+        "total_palavras": 32082,
+        "total_caracteres": 207118,
+        "minimo_palavras": 3,
+        "mediana_palavras": 37.0,
+        "p95_palavras": 491,
+        "maximo_palavras": 780,
+        "quantidade_acima_limite": 5,
+        "cenarios_tokens_por_caracteres": {
+          "3": 69126,
+          "4": 51869,
+          "5": 41522
+        }
+      },
+      "texto_recuperacao": {
+        "total_palavras": 37571,
+        "total_caracteres": 243315,
+        "minimo_palavras": 11,
+        "mediana_palavras": 61.0,
+        "p95_palavras": 511,
+        "maximo_palavras": 798,
+        "quantidade_acima_limite": 19,
+        "cenarios_tokens_por_caracteres": {
+          "3": 81193,
+          "4": 60926,
+          "5": 48765
+        }
+      },
+      "caracteres_adicionados_pelo_contexto": 36197,
+      "pendencias": [
+        {
+          "id_chunk": "Manual de Indicações Geográficas::2.3.parte_02",
+          "palavras": 780,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::6.1.1.parte_03",
+          "palavras": 539,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::6.2.parte_02",
+          "palavras": 688,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::7.1.3.parte_03",
+          "palavras": 714,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        },
+        {
+          "id_chunk": "Manual de Indicações Geográficas::7.1.5.parte_02",
+          "palavras": 504,
+          "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+        }
+      ],
+      "por_fonte": {
+        "Manual de Indicações Geográficas": {
+          "quantidade_chunks": 119,
+          "max_palavras": 500,
+          "conteudo": {
+            "total_palavras": 28742,
+            "total_caracteres": 184475,
+            "minimo_palavras": 3,
+            "mediana_palavras": 215,
+            "p95_palavras": 500,
+            "maximo_palavras": 780,
+            "quantidade_acima_limite": 5,
+            "cenarios_tokens_por_caracteres": {
+              "3": 61535,
+              "4": 46159,
+              "5": 36940
+            }
+          },
+          "texto_recuperacao": {
+            "total_palavras": 30864,
+            "total_caracteres": 199827,
+            "minimo_palavras": 11,
+            "mediana_palavras": 231,
+            "p95_palavras": 524,
+            "maximo_palavras": 798,
+            "quantidade_acima_limite": 19,
+            "cenarios_tokens_por_caracteres": {
+              "3": 66650,
+              "4": 50003,
+              "5": 40012
+            }
+          },
+          "caracteres_adicionados_pelo_contexto": 15352,
+          "pendencias": [
+            {
+              "id_chunk": "Manual de Indicações Geográficas::2.3.parte_02",
+              "palavras": 780,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::6.1.1.parte_03",
+              "palavras": 539,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::6.2.parte_02",
+              "palavras": 688,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::7.1.3.parte_03",
+              "palavras": 714,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            },
+            {
+              "id_chunk": "Manual de Indicações Geográficas::7.1.5.parte_02",
+              "palavras": 504,
+              "motivo": "Sem corte interno aplicado a item ou sentença grande; pode incluir prosa após a lista. Revisar estrutura."
+            }
+          ]
+        },
+        "Portaria INPI/PR nº 04/2022": {
+          "quantidade_chunks": 137,
+          "max_palavras": 500,
+          "conteudo": {
+            "total_palavras": 3340,
+            "total_caracteres": 22643,
+            "minimo_palavras": 5,
+            "mediana_palavras": 22,
+            "p95_palavras": 51,
+            "maximo_palavras": 128,
+            "quantidade_acima_limite": 0,
+            "cenarios_tokens_por_caracteres": {
+              "3": 7591,
+              "4": 5710,
+              "5": 4582
+            }
+          },
+          "texto_recuperacao": {
+            "total_palavras": 6707,
+            "total_caracteres": 43488,
+            "minimo_palavras": 16,
+            "mediana_palavras": 48,
+            "p95_palavras": 82,
+            "maximo_palavras": 153,
+            "quantidade_acima_limite": 0,
+            "cenarios_tokens_por_caracteres": {
+              "3": 14543,
+              "4": 10923,
+              "5": 8753
+            }
+          },
+          "caracteres_adicionados_pelo_contexto": 20845,
+          "pendencias": []
+        }
+      }
+    }
+  ]
+}

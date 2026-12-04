@@ -1,0 +1,15 @@
+{
+  "habilitado": true,
+  "modelo": "BAAI/bge-reranker-v2-m3",
+  "revisao": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "backend": "FlagEmbedding",
+  "versao_backend": "1.4.2",
+  "dispositivo": "cpu",
+  "tamanho_lote": 2,
+  "limite_tokens": 1024,
+  "limite_tokens_consulta": 256,
+  "quantidade_candidatos": 20,
+  "quantidade_final": 5,
+  "campo_documento": "texto_recuperacao",
+  "normalizar_scores": false
+}

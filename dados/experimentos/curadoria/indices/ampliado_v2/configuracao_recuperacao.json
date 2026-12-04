@@ -1,0 +1,24 @@
+{
+  "arquivo_chunks": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\curadoria\\indices\\ampliado_v2\\chunks.jsonl",
+  "diretorio_indice": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\curadoria\\indices\\ampliado_v2\\indice",
+  "diretorio_modelos": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\modelos",
+  "modelo_embeddings": "BAAI/bge-m3",
+  "revisao_modelo": "5617a9f61b028005a4858fdac845db406aefb181",
+  "dispositivo": "cpu",
+  "tamanho_lote": 2,
+  "top_k": 5,
+  "curadoria": {
+    "versao_corpus": "corpus_curado_ampliado_v2",
+    "arquivo_corpus_origem": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\processados\\chunks.jsonl",
+    "diretorio_indice_origem": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\indice",
+    "arquivo_manifesto": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\curadoria\\revisao_v2\\manifesto_revisado.jsonl",
+    "arquivo_registro_versao": "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\curadoria\\indices\\ampliado_v2\\registro_versao.json",
+    "hash_corpus_origem_sha256": "009871497dad4b1bcca4090722c1c5198a3a12ad0207b2eceff8357c92e0bdd1",
+    "hash_manifesto_sha256": "067e852c03355954b0327996e434838ccd839a68fce14223283a499c4e3b8ede",
+    "perfil": "ampliado",
+    "arquivos_referencias": [
+      "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\avaliacao\\referencias.jsonl",
+      "C:\\Users\\allan\\Projetos\\iguia-ai\\dados\\experimentos\\avaliacao\\referencias_36_selecionados.jsonl"
+    ]
+  }
+}
